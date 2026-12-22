@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.1</Version>
+    <!-- Keep local folder names out of the published files. -->
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+
+    <ModType>mod</ModType>
+    <ModName>AutoGuard</ModName>
+    <ModMain>AutoGuard.AutoGuardMod</ModMain>
+    <!-- Pass -p:AutoInstallMod=true to copy the build into the game's coremod/mods folder. -->
+    <AutoInstallMod Condition="'$(AutoInstallMod)' == ''">false</AutoInstallMod>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ModTag Include="Gameplay" />
+    <PackageReference Include="DeadCellsCoreModding.MDK" Version="1.0.1" />
+  </ItemGroup>
+</Project>

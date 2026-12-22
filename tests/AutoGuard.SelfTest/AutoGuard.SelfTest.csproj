@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <ModType>mod</ModType>
+    <ModName>AutoGuardSelfTest</ModName>
+    <ModMain>AutoGuard.SelfTest.SelfTestMod</ModMain>
+    <AutoInstallMod>false</AutoInstallMod>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="DeadCellsCoreModding.MDK" Version="1.0.1" />
+    <ProjectReference Include="../../src/AutoGuard/AutoGuard.csproj" Private="false" />
+  </ItemGroup>
+</Project>
